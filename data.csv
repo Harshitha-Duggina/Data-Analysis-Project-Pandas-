@@ -1,0 +1,16 @@
+id,name,category,amount,date
+1,Alice,Electronics,1200,2024-01-10
+2,Bob,Clothing,800,2024-01-12
+3,Charlie,Groceries,300,2024-01-15
+4,David,Electronics,1500,2024-01-18
+5,Eva,Clothing,950,2024-01-20
+6,Frank,Groceries,400,2024-01-22
+7,Grace,Electronics,2000,2024-01-25
+8,Helen,Clothing,700,2024-01-28
+9,Ian,Groceries,350,2024-02-01
+10,Jack,Electronics,1800,2024-02-05
+11,Kate,Clothing,1100,2024-02-07
+12,Liam,Groceries,500,2024-02-10
+13,Mia,Electronics,2200,2024-02-12
+14,Noah,Clothing,650,2024-02-15
+15,Olivia,Groceries,450,2024-02-18
